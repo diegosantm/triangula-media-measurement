@@ -1,0 +1,10 @@
+{
+  "name": "triangula-media-measurement",
+  "version": "1.0.0",
+  "description": "Media measurement dashboard: MMM, incrementality, brand lift, plan vs actual",
+  "license": "MIT",
+  "dependencies": {
+    "chart.js": "^4.4.4"
+  },
+  "private": true
+}
